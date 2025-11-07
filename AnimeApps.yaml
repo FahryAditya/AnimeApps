@@ -1,0 +1,52 @@
+name: animeapps
+description: Aplikasi anime gabungan Wibuku dan LiveChart menggunakan Flutter.
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`.
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP Client untuk memanggil Jikan API
+  http: ^1.2.0
+  
+  # Untuk menyimpan data favorit secara lokal (SharedPreferences)
+  shared_preferences: ^2.2.2
+  
+  # Untuk membuat carousel di Home Page
+  carousel_slider: ^4.2.1
+  
+  # Untuk caching gambar jaringan (wajib untuk aplikasi modern)
+  cached_network_image: ^3.3.1
+  
+  # Untuk efek loading placeholder (shimmer effect)
+  shimmer: ^3.0.0
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^2.0.0
+
+flutter:
+  # Opsi Material Design harus disetel ke true.
+  uses-material-design: true
+
+  # Tambahkan Font Poppins atau Roboto (jika menggunakan font kustom selain default)
+  # Jika Anda hanya menggunakan 'Roboto' yang sudah built-in, section ini opsional.
+  # Jika ingin menambahkan Poppins, Anda perlu mendownload file Poppins dan menambahkannya ke folder 'assets/fonts'.
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
+  #       - asset: assets/fonts/Roboto-Bold.ttf
+  #         weight: 700
+
